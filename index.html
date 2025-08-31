@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testnet - Swap, Stake & Results</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <h1 class="main-title">Test LST, DeFine the future</h1>
+        
+        <!-- Card Container -->
+        <div class="card-container">
+            <!-- Navigation Arrows -->
+            <button class="nav-arrow nav-arrow-left" id="prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            
+            <button class="nav-arrow nav-arrow-right" id="nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Cards -->
+            <div class="cards-wrapper">
+                <!-- Swap Card -->
+                <div class="card swap-card active" data-card="swap">
+                    <div class="card-header">
+                        <div class="card-icons">
+                        </div>
+                        <div class="card-stats">
+                        </div>
+                    </div>
+                    
+                    <h2 class="card-title">SWAP</h2>
+                    
+                    <div class="card-content">
+                        <div class="swap-interface">
+                            <div class="swap-input-group">
+                                <div class="input-label">You Pay</div>
+                                <div class="input-container">
+                                    <input type="number" class="swap-input" placeholder="0.0" value="0.1" max="2.45" step="0.01">
+                                    <div class="token-selector">
+                                        <span class="token-symbol">ETH</span>
+                                    </div>
+                                </div>
+                                <div class="balance-info">Balance: 2.45 ETH</div>
+                            </div>
+                            
+                            <div class="swap-arrow">
+                                <i class="fas fa-arrow-down"></i>
+                            </div>
+                            
+                            <div class="swap-input-group">
+                                <div class="input-label">You Receive</div>
+                                <div class="input-container">
+                                    <input type="number" class="swap-input" placeholder="0.0" value="2256.45" readonly>
+                                    <div class="token-selector">
+                                        <span class="token-symbol">LST</span>
+                                    </div>
+                                </div>
+                                <div class="balance-info">Balance: 0.0 LST</div>
+                            </div>
+                            
+
+                            
+                            <button class="swap-button">
+                                <span>Swap</span>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                    </div>
+                    
+                    <!-- Success Overlay -->
+                    <div class="success-overlay">
+                        <div class="success-circle">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="success-text">Swap Successful!</div>
+                    </div>
+                </div>
+
+                <!-- Stake Card -->
+                <div class="card stake-card" data-card="stake">
+                    <div class="card-header">
+                        <div class="card-icons">
+                        </div>
+                        <div class="card-stats">
+                        </div>
+                    </div>
+                    
+                    <h2 class="card-title">STAKE</h2>
+                    
+                    <div class="card-content">
+                        <div class="stake-interface">
+                            <div class="stake-input-group">
+                                <div class="input-label">Stake Amount</div>
+                                <div class="input-container">
+                                    <input type="number" class="stake-input" placeholder="0.0" value="100" max="1000" step="10">
+                                    <div class="token-selector">
+                                        <span class="token-symbol">LST</span>
+                                    </div>
+                                </div>
+                                <div class="balance-info">Balance: 2256.45 LST</div>
+                            </div>
+                            
+                            <div class="stake-details">
+                                <div class="detail-row">
+                                    <span>Staking Period</span>
+                                    <span class="staking-period">3 Months</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span>Reward Rate</span>
+                                    <span class="reward-rate">3%</span>
+                                </div>
+                                <div class="detail-row">
+                                    <span>Estimated Rewards</span>
+                                    <span class="rewards-amount">3.00 LST</span>
+                                </div>
+                            </div>
+                            
+                            <div class="staking-options">
+                                <button class="staking-option active" data-period="3" data-rate="3">
+                                    <span class="period">3 Months</span>
+                                    <span class="rate">3%</span>
+                                </button>
+                                <button class="staking-option" data-period="6" data-rate="7">
+                                    <span class="period">6 Months</span>
+                                    <span class="rate">7%</span>
+                                </button>
+                                <button class="staking-option" data-period="12" data-rate="16">
+                                    <span class="period">12 Months</span>
+                                    <span class="rate">16%</span>
+                                </button>
+                            </div>
+                            
+                            <button class="stake-button">
+                                <span>Stake LST</span>
+                            </button>
+                        </div>
+                        
+                        <!-- Success Overlay -->
+                        <div class="success-overlay">
+                            <div class="success-circle">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="success-text">Stake Successful!</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                    </div>
+                </div>
+
+                <!-- Result Card -->
+                <div class="card result-card" data-card="result">
+                    <div class="card-header">
+                        <div class="card-icons">
+                        </div>
+                        <div class="card-stats">
+                        </div>
+                    </div>
+                    
+                    <h2 class="card-title">RESULTS</h2>
+                    
+                    <div class="card-content">
+                        <div class="results-interface">
+                            <div class="wallet-input-group">
+                                <div class="input-label">Enter Your Wallet Address</div>
+                                <div class="input-container">
+                                    <input type="text" class="wallet-input" placeholder="0x..." maxlength="42">
+                                </div>
+                                <button class="next-button">Next</button>
+                            </div>
+                            
+                            <div class="loading-container" style="display: none;">
+                                <div class="loading-spinner"></div>
+                            </div>
+                            
+                            <div class="txn-result" style="display: none;">
+                                <div class="txn-label">Your LST Beta TXN Address</div>
+                                <div class="txn-address-container">
+                                    <div class="txn-address"></div>
+                                    <button class="copy-button">Copy</button>
+                                </div>
+                                <div class="mail-notification">
+                                    Send this TXN address to: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=lstbetatestnet@gmail.com&su=LST Beta TXN Address&body=My LST Beta TXN Address: " class="mail-link" target="_blank">lstbetatestnet@gmail.com</a>
+                                </div>
+                                <button class="done-button">Done</button>
+                            </div>
+                        </div>
+                        
+                        <!-- Success Overlay -->
+                        <div class="success-overlay">
+                            <div class="success-circle">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="success-text">Results Successful!</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-footer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
